@@ -15,7 +15,7 @@ Points will be given depending on the total time survived and the musical notes 
 There will be 10 levels that the player will be able to journey through. Each level will represent a different area throughout the world and will introduce new enemies and harder objectives to meet when collecting notes. 
 
 # Sketch
-
+![](https://i.imgur.com/VWx00pB.jpg)
 # Features 
 ## C-Level
   - Title Screen
