@@ -1,7 +1,7 @@
 # Project Proposal
 
 ## Overview 
-Welcome to the world of music! A life that is filled with enchanting tunes and a very dark secret. A world that was once pure has been infested with musical enemies that are in your way to freedom. In your rush to get away, you managed to lose the musical notes to your musical masterpiece. As you continue throughout the vast world of LaLa Land you must save the world by collecting the lost musical notes that will help save the world of music. Are you up to the challenge? The road ahead is dangerous and very few have survived. So put on your running shoes and get ready to get jiggy with it. Every musician is depending on you. My name is Beethoven and this is your mission whether you choose to accept it. 
+Welcome to the world of music! A life that is filled with enchanting tunes and a very dark secret. A world that was once pure has been infested with musical enemies that are in your way to freedom. In your rush to get away, you managed to lose the musical notes to your musical masterpiece. As you continue throughout the vast world of LaLa Land you must save the world by collecting the lost musical notes that will help save the world of music. Are you up to the challenge? The road ahead is dangerous and very few have survived. So put on your running shoes and get ready to get jiggy with it. Every musician is depending on you. My name is Beethoven and this is your mission shoot you choose to accept it. 
 
 # Game Details 
 
