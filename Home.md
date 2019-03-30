@@ -1,12 +1,12 @@
 # Project Overview
 
 ## Game
-- Project Proposal
+- [[Project Proposal]]
 
 ## Design
-- Game Specifications
+- [[Game Specifications]]
 
 ## Log 
-- StonesJournal
+- [[StonesJournal]]
 
 
