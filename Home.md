@@ -5,6 +5,7 @@
 
 ## Design
 - [[Game Specifications]]
+- [[Road Map]]
 
 ## Log 
 - [[StonesJournal]]
