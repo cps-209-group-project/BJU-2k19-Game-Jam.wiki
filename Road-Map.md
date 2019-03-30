@@ -28,4 +28,4 @@
 | Multiple Levels  | Required  | N/A | Incomplete |
 | Animation | Required | N/A | Incomplete |
 | Multi-Planar Gameplay | Required | N/A| Incomplete |
-| Easter Eggs | Required | N/A | Incomplete |
+| Easter Eggs | Bonus | N/A | Incomplete |
