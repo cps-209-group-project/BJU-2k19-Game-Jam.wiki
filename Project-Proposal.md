@@ -17,7 +17,7 @@ There will be 10 levels that the player will be able to journey through. Each le
 # Sketch
 ![](https://i.imgur.com/VWx00pB.jpg)
 # Features 
-## C-Level
+## B-Level
   - Title Screen
   - Help Screen
   - High Score Screen
@@ -27,14 +27,12 @@ There will be 10 levels that the player will be able to journey through. Each le
   - Enemies/Obstacles
   - Sound effects
   - Basic gameplay (no animation)
-
-## B-Level
- - Real Time
- - Animation
- - Multi-planar gameplay (verticality and jumping on top of objects)
+  - Real Time
 
 ## A-Level
  - Multiple Levels
+ - Animation
+ - Multi-planar gameplay (verticality and jumping on top of objects)
 
 ## Bonus
 - Easter Eggs
