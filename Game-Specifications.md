@@ -1,3 +1,64 @@
 # Game Details
 
-Coming soon....
+# Objects and Sounds
+
+#Images here
+
+
+Sounds:
+Sound effects found at zapsplat.com & freemusicarchive.org
+
+Game title screen - https://www.zapsplat.com/music/symphony-orchestra-tuning-up-before-concert-with-people-in-audience/
+Game play - https://www.zapsplat.com/music/on-the-ball-cartoon-music-with-orchestral-elements/
+Game over - 
+Game won - Advent_Chamber_Orchestra_-_04_-_Mozart_-_Eine_Kleine_Nachtmusik_allegro
+Good note collection - various high pitch tones
+Accidental contact - various dissonant plucking https://www.zapsplat.com/music/cartoon-impact-ukulele-strings-slight-ascend-1/
+
+# Gameplay
+A player will start at the Title Screen. They will be shown several options where they may go. The main option will be the start game button. This will bring up the game window and begin the game. The player will begin with five lives. They will begin to be bombarded by oncoming musical notes. Each note that is collected will give them specific points while each flat/sharp that is hit will take a life. If the player manages to get the number of objective notes for that level, he will proceed to the next level with increased difficulty. Each level poses more enemies and faster speeds. 
+
+# Player Lives
+Players will start the game with five lives and when they come in contact with a sharp or flat they will lose a life. As the difficulty increases so will the damage taken. (Still to be continued)
+# Level Design
+Each level is designed to increase in difficulty. Each level will have a specific number of notes to collect to advance to the next level. The higher the level you advance to the higher the speed each object possesses. The enemy will also deal more damage to you.
+
+# Player Death
+The player will die when he loses all of his remaining hearts. The player loses a heart when he hits a sharp or flat note. 
+
+# HUD (Heads Up Display)
+The following elements will be viewable
+- Timer
+- Health
+- Objective notes to grab each level
+
+# Game Controls
+Player will be allowed to jump
+
+Space Bar = Jump
+
+# Scoring Points
+Players will receive points based on the notes they hit.
+
+Eighth Note = 100
+Quarter Note = 200
+Half Note = 300
+Whole Note = 400
+
+# Level Progression
+The player will proceed once the objective number of notes are collected.
+
+# Title Screen
+This screen will have buttons that open the help screen, high score screen, about screen, and being able to start the game. 
+
+# Help Screen
+A help screen will display the objective and controls. Also will give a list of what each note gives you and how to play the game.
+
+# High Score Screen
+This screen will show the high scores the players who has played the game.
+
+# About Screen
+This screen will display the developers that wrote the game.
+
+# Technical Information
+Runs on Windows
