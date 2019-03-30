@@ -29,3 +29,12 @@
 | Animation | Required | N/A | Incomplete |
 | Multi-Planar Gameplay | Required | N/A| Incomplete |
 | Easter Eggs | Bonus | N/A | Incomplete |
+
+# Key Responsibilities 
+
+| Responsibility  |Assigned | 
+| ------------- | ------------- | 
+| Auxiliary Screens  | Ana |
+| Serialization  | Jason |
+| Game Play (Enemy/Environment) | Stone |
+| Game Play (Player) | Robin|
