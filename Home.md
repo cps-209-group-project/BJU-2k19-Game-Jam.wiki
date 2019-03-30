@@ -1,1 +1,12 @@
-Welcome to the BJU-2k19-Game-Jam wiki!
+# Project Overview
+
+## Game
+- Project Proposal
+
+## Design
+- Game Specifications
+
+## Log 
+- StonesJournal
+
+
