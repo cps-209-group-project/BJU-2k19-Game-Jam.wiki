@@ -10,10 +10,10 @@ Sound effects found at zapsplat.com & freemusicarchive.org
 
 Game title screen - https://www.zapsplat.com/music/symphony-orchestra-tuning-up-before-concert-with-people-in-audience/
 Game play - https://www.zapsplat.com/music/on-the-ball-cartoon-music-with-orchestral-elements/
-Game over - 
-Game won - Advent_Chamber_Orchestra_-_04_-_Mozart_-_Eine_Kleine_Nachtmusik_allegro
-Good note collection - various high pitch tones
-Accidental contact - various dissonant plucking https://www.zapsplat.com/music/cartoon-impact-ukulele-strings-slight-ascend-1/
+Game over - https://www.zapsplat.com/music/cartoon-fail-descending-musical-tone-with-tuba-marimba-and-oboe/
+Game won - http://freemusicarchive.org/music/Advent_Chamber_Orchestra/Selections_from_the_2005-2006_Season/Advent_Chamber_Orchestra_-_04_-_Mozart_-_A_Little_Night_Music_allegro
+Good note collection - https://www.zapsplat.com/music/gamelan-gender-small-single-mallet-hit-high-pitched-3/
+Accidental contact - https://www.zapsplat.com/music/cartoon-impact-ukulele-strings-slight-ascend-1/
 
 # Gameplay
 A player will start at the Title Screen. They will be shown several options where they may go. The main option will be the start game button. This will bring up the game window and begin the game. The player will begin with five lives. They will begin to be bombarded by oncoming musical notes. Each note that is collected will give them specific points while each flat/sharp that is hit will take a life. If the player manages to get the number of objective notes for that level, he will proceed to the next level with increased difficulty. Each level poses more enemies and faster speeds. 
