@@ -9,8 +9,8 @@ Example save file contents: Sharp,5,30,133,240:HalfNote,200,250,0.
 
 # Links:
 
-Save/Load Methods: 
+Save/Load Methods: [https://github.com/cps-209-group-project/BJU-2k19-Game-Jam/blob/master/Symphony%20Sprint/Game%20Model/GameController.cs](https://github.com/cps-209-group-project/BJU-2k19-Game-Jam/blob/master/Symphony%20Sprint/Game%20Model/GameController.cs)
  
-Serialize Tests: 
+Serialize Tests: [https://github.com/cps-209-group-project/BJU-2k19-Game-Jam/blob/master/Symphony%20Sprint/Game%20Model/GameControllerTest.cs](https://github.com/cps-209-group-project/BJU-2k19-Game-Jam/blob/master/Symphony%20Sprint/Game%20Model/GameControllerTest.cs)
 
 Test Save File: [https://github.com/cps-209-group-project/BJU-2k19-Game-Jam/blob/master/Symphony%20Sprint/GameSaves/13-27-15.txt](https://github.com/cps-209-group-project/BJU-2k19-Game-Jam/blob/master/Symphony%20Sprint/GameSaves/13-27-15.txt)
