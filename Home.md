@@ -5,6 +5,7 @@
 
 ## Design
 - [[Game Specifications]]
+- [[Serialization Design]]
 - [[Road Map]]
 
 ## Log 
