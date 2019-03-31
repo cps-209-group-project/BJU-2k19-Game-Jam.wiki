@@ -1,9 +1,3 @@
-# Accomplished Duties
-
-- Wiki Proposal
-- Game Model
-- Road Map
-
 |Date|Work Accomplished|Hours|
 |----|-----------------|-----|
 |3/27|Created Git Organization and put the Wiki together.|1|
