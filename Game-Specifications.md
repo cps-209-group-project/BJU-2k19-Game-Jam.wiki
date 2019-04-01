@@ -2,10 +2,10 @@
 
 # Objects and Sounds
 
-#Images here
+## Images
 
 
-Sounds:
+## Sounds:
 Sound effects found at zapsplat.com & freemusicarchive.org
 
 - Game title screen - https://www.zapsplat.com/music/symphony-orchestra-tuning-up-before-concert-with-people-in-audience/
