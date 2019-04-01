@@ -14,10 +14,10 @@
 
 | Project Feature  | Type | Assigned | Status |
 | ------------- | ------------- | ------ | ---- |
-| Collision Detection  | Required  | N/A | Incomplete |
-| Sound Effects | Required | N/A | Incomplete |
-| Difficulty Modes | Required | N/A| Incomplete |
-| Cheat Mode | Required | N/A | Incomplete |
+| Collision Detection  | Required  | Stone | Incomplete |
+| Sound Effects | Required | Robin | Incomplete |
+| Difficulty Modes | Required | Jason | Incomplete |
+| Cheat Mode | Required | Robin | Incomplete |
 | About Screen | Required | Ana| Incomplete |
 | Help Screen | Required | Ana| Incomplete |
 
@@ -25,10 +25,10 @@
 
 | Project Feature  | Type | Assigned | Status |
 | ------------- | ------------- | ------ | ---- |
-| Multiple Levels  | Required  | N/A | Incomplete |
-| Animation | Required | N/A | Incomplete |
-| Multi-Planar Gameplay | Required | N/A| Incomplete |
-| Easter Eggs | Bonus | N/A | Incomplete |
+| Multiple Levels  | Required  | Jason | Incomplete |
+| Animation | Required | Ana | Incomplete |
+| Multi-Planar Gameplay | Required | Stone | Incomplete |
+| Easter Eggs | Bonus | Robin | Incomplete |
 
 # Key Responsibilities 
 
