@@ -36,6 +36,7 @@ The following elements will be viewable
 Player will be allowed to jump
 
 Space Bar = Jump
+Double Tap Space Bar = Double Jump
 
 # Scoring Points
 Players will receive points based on the notes they hit.
