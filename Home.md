@@ -5,6 +5,7 @@
 
 ## Design
 - [[Game Specifications]]
+- [[High Scores]]
 - [[Serialization Design]]
 - [[Road Map]]
 - [[Game Object Model]]
