@@ -8,8 +8,9 @@
 - [[Serialization Design]]
 - [[Road Map]]
 
-## Log 
-- [[JournalJason]]
-- [[JournalStone]]
+## Log
+### Journals 
+- [[Jason]]
+- [[Stone]]
 
 
