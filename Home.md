@@ -9,7 +9,7 @@
 - [[Road Map]]
 
 ## Log 
-- [[JournalJasonl]]
+- [[JournalJason]]
 - [[JournalStone]]
 
 
