@@ -5,7 +5,7 @@ The file itself will contain one line, with the objects being separated by colon
 
 Essentially, the format for a single object is this: {Object,property,property,property}.
 
-Example save file contents: Sharp,5,30,133,240:HalfNote,200,250,0.
+Example save file contents: Sharp,5,30,133,240:HalfNote,300,250,0.
 
 # Links:
 
