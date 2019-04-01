@@ -32,6 +32,7 @@ The following elements will be viewable
 - Health
 - Objective notes to grab each level
 - Score
+- Level
 
 # Game Controls
 Player will be allowed to jump
