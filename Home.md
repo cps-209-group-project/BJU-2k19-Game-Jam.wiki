@@ -10,7 +10,7 @@
 
 ## Log
 ### Journals 
-- [[Jason]]
-- [[Stone]]
+- [[JasonsJournal]]
+- [[StonesJournal]]
 
 
