@@ -31,6 +31,7 @@ The following elements will be viewable
 - Timer
 - Health
 - Objective notes to grab each level
+- Score
 
 # Game Controls
 Player will be allowed to jump
@@ -48,6 +49,16 @@ Whole Note = 400
 
 # Level Progression
 The player will proceed once the objective number of notes are collected.
+   Largo - 10 notes
+   Adagio - 20 notes
+   Andante - 30 notes
+   Andantino - 40 notes
+   Moderato - 50 notes
+   Allegretto - 60 notes
+   Allegro - 70 notes
+   Vivace - 80 notes
+   Presto - 90 notes
+   Prestissimo - 100 notes
 
 # Title Screen
 This screen will have buttons that open the help screen, high score screen, about screen, and being able to start the game. 
