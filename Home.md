@@ -7,6 +7,7 @@
 - [[Game Specifications]]
 - [[Serialization Design]]
 - [[Road Map]]
+- [[Object Model]]
 
 ## Log
 ### Journals 
