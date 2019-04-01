@@ -1,2 +1,2 @@
 # Object Model
-![](https://imgur.com/a/vxBmlgz)
+![](https://i.imgur.com/QO551o1.png)
