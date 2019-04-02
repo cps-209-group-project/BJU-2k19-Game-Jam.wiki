@@ -69,10 +69,10 @@ This screen will have buttons that open the help screen, high score screen, abou
 A help screen will display the objective and controls. Also will give a list of what each note gives you and how to play the game.
 
 # High Score Screen
-This screen will show the high scores the players who has played the game.
+This screen will show the high scores of the players who have previously played.
 
 # About Screen
 This screen will display the developers that wrote the game.
 
 # Technical Information
-Runs on Windows
+Runs on Windows 10.
