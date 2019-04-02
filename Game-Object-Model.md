@@ -6,20 +6,41 @@ Holds instance to Level.
 - Player : holds an instance to the Player.
 - Points : Holds the points achieved during the game.
 - Notes : Holds the notes picked up during the game.
+
 ## Level
+- GameObjs : Holds a list of the game objects currently in the level.
+- Note Objective : The number of required notes for each level.
 
 ## Player
+Holds key events that set the bool "isJumping" to true.
+- isJumping : a bool to hold the state of the player.
 
 ## GameObject
+A abstract class that every game object inherits from.
+- ImgPath : Holds the path to the object image.
+- PosX : holds the x-coord position of the object on the screen.
+- PosY : holds the y-coord position of the object on the screen.
+- Speed : holds the speed of the object.
 
 ### Sharp
+Inherits the properties from GameObject.
+- Damage : the damage value given when this enemy is hit.
 
 ### Flat
-
+Inherits the properties from GameObject.
+- Damage : the damage value given when this enemy is hit.
 ### WholeNote
+Inherits from Game Object
+- Points : the point value given when this note is collected.
 
 ### EighthNote
+Inherits from Game Object
+- Points : the point value given when this note is collected.
 
 ### HalfNote
+Inherits from Game Object
+- Points : the point value given when this note is collected.
 
 ### QuarterNote
+Inherits from Game Object
+- Points : the point value given when this note is collected.
