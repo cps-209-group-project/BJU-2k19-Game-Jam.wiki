@@ -3,3 +3,4 @@
 |3/27|Created Git Organization and put the Wiki together.|1|
 |3/28|Put the project proposal together and made a PDF form|1|
 |3/30|Programmed the Object Model and organized it. Wrote the Road Map and Game Specifications. Put together the Git repository and organized it nicely.|5|
+|4/1|Did some more work on the Object Model code and cleaned up the repository |1|
