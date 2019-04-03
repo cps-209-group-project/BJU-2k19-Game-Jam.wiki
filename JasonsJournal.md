@@ -2,3 +2,4 @@
 |----|-----------------|-----|
 |3/30|Worked on understanding serialization and wrote code for it.|3|
 |3/31|Continued working on serialization code and wrote Serialization Design page.|2|
+|4/3|Doing Save/Load and Serialization Rework. |.75|
