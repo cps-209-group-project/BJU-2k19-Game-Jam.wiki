@@ -5,4 +5,5 @@
 |3/30|Programmed the Object Model and organized it. Wrote the Road Map and Game Specifications. Put together the Git repository and organized it nicely.|5|
 |4/1|Did some more work on the Object Model code and cleaned up the repository |1|
 |4/3|Implemented the game window and added the game object mechanics |3|
-||Total Hours|11|
+|4/4|Did more work on enemy and note movement |3|
+||Total Hours|14|
