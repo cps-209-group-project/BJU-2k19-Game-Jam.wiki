@@ -16,10 +16,10 @@ Sound effects found at zapsplat.com & freemusicarchive.org
 - Accidental contact - https://www.zapsplat.com/music/cartoon-impact-ukulele-strings-slight-ascend-1/
 
 # Gameplay
-A player will start at the Title Screen. They will be shown several options where they may go. The main option will be the start game button. This will bring up the game window and begin the game. The player will begin with five lives. They will begin to be bombarded by oncoming musical notes. Each note that is collected will give them specific points while each flat/sharp that is hit will take a life. If the player manages to get the number of objective notes for that level, he will proceed to the next level with increased difficulty. Each level poses more enemies and faster speeds. 
+A player will start at the Title Screen. They will be shown several options where they may go. (Start Game, About, High Scores) The main option will be the start game button. This will bring up the game window and begin the game. The player will begin with five lives. It will be a side scroll game view. The player will begin to be bombarded by oncoming musical notes. Each note that is collected will give a unique point value depending on the note collected. Each flat/sharp that the player hits will take a life from the player. If the player manages to get the number of objective notes for that level, he will proceed to the next level with increased difficulty. Each level poses more enemies and faster speeds. 
 
 # Player Lives
-Players will start the game with five lives and when they come in contact with a sharp or flat they will lose a life. As the difficulty increases so will the damage taken. (Still to be continued)
+Players will start the game with five lives and when they come in contact with a sharp or flat they will lose a life.
 # Level Design
 Each level is designed to increase in difficulty. Each level will have a specific number of notes to collect to advance to the next level. The higher the level you advance to the higher the speed each object possesses. The enemy will also deal more damage to you.
 
