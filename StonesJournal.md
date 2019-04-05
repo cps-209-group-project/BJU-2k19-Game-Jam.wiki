@@ -1,4 +1,4 @@
-||Total Hours|14|
+## Total Hours: 14
 
 |Date|Work Accomplished|Hours|
 |----|-----------------|-----|
