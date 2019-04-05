@@ -2,7 +2,7 @@
 Saved game files will be set in the GameSave folder, and the player can enter a string to determine the name of the file. Example file name: "leveltwo.txt". The player can choose which save they would like to load based on the name of the file.
 
 The file itself will contain one line.
-The GameController is the uppermost level of the serialization, so its components (Points, Notes, Player, and Level) are separated by a vertical bar, |. The components are separated from their values (or their own components) by a colon, :.
+The GameController is the uppermost level of the serialization, so its components (Points, Notes, Player, and Level) are separated by a vertical bar, |. These components are separated from their values or components (Lives, PosX, PosY, ImgPath, etc) by a colon, :.
 
 
 
