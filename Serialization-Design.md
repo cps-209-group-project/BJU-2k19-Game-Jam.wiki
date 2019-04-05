@@ -13,4 +13,4 @@ Save/Load Methods: [Link](https://github.com/cps-209-group-project/BJU-2k19-Game
  
 Serialize Tests: [Link](https://github.com/cps-209-group-project/BJU-2k19-Game-Jam/blob/master/Symphony%20Sprint/Game%20Model/GameControllerTest.cs)
 
-Test Save File: [Link](https://github.com/cps-209-group-project/BJU-2k19-Game-Jam/blob/master/Symphony%20Sprint/GameSaves/13-27-15.txt)
+Test Save File: [Link](https://github.com/cps-209-group-project/BJU-2k19-Game-Jam/blob/master/Symphony%20Sprint/GameSaves/test.txt)
