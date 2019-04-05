@@ -1,9 +1,10 @@
 # General
 Saved game files will be set in the GameSave folder, and the player can enter a string to determine the name of the file. Example file name: "leveltwo.txt". The player can choose which save they would like to load based on the name of the file.
 
-The file itself will contain one line. 
+The file itself will contain one line.
+The GameController is the uppermost level of the serialization, so its components (Points, Notes, Player, and Level) are separated by a vertical bar, |. The components are separated from their values (or their own components) by a colon, :.
 
-Essentially, the format for a single object is this: {Object,property,property,property}.
+
 
 Example save file contents: Points:52|Notes:99|Player:Lives=3,Height=0,PosX=20,PoxY=20,ImgPath=p2.png|Level:Difficulty=>EASY&NoteObjective=>90&GameObjects=>Speed=3,PosX=20,PoxY=20,ImgPath=o1.png;Speed=2,PosX=5,PoxY=10,ImgPath=o2.png
 
