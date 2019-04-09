@@ -8,4 +8,4 @@
 |4/1|Did some more work on the Object Model code and cleaned up the repository |1|
 |4/3|Implemented the game window and added the game object mechanics |3|
 |4/4|Did more work on enemy and note movement |3|
-|4/4|Polished Game screen and worked on random position generator |6|
+|4/8|Polished Game screen and worked on random position generator |6|
