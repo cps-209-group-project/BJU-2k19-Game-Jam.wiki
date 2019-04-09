@@ -6,7 +6,7 @@
 | ------------- | ------------- | ------ | ---- |
 | Title Screen  | Required  | Ana | Complete |
 | High Score Screen | Required | Ana | Complete |
-| Save/Load | Required | Jason | Complete |
+| Save/Load | Required | Jason | Incomplete (Moved to BETA) |
 | Player Movement | Required | Robin | Complete |
 | Enemy Movement | Required | Stone| Complete  |
 
@@ -15,7 +15,9 @@
 | Project Feature  | Type | Assigned | Status |
 | ------------- | ------------- | ------ | ---- |
 | Collision Detection  | Required  | Stone | Incomplete |
+| Basic Gameplay  | Required  | Stone | Incomplete |
 | Sound Effects | Required | Robin | Incomplete |
+| Save/Load | Required | Jason | Incomplete |
 | Difficulty Modes | Required | Jason | Incomplete |
 | Cheat Mode | Required | Robin | Incomplete |
 | About Screen | Required | Ana| Incomplete |
