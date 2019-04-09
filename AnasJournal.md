@@ -8,3 +8,7 @@
 |3/3|Designed high score screens and created template for game screen |2|
 |4/01|Created high score class and added methods, instance variables, and unit tests and added to Wiki. |2|
 |4/02|Worked on about screen. |.5|
+|4/03|Worked on graphics for title and highscore screens |1|
+|4/02|Worked on highscore classes and design and writing code|1|
+|4/02|Worked on highscore class and implementing code and designing GUI for highscore and start page. |3.5|
+|4/02|Fixed bugs in code and got unit tests to run |2.5|
