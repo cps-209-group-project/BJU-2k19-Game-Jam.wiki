@@ -4,4 +4,7 @@
 |3/31|Continued working on serialization code and wrote Serialization Design page.|2|
 |4/03|Doing Save/Load and Serialization rework. |.75|
 |4/04|Almost completely finished Save/Load rework. |3|
-|Total Hours||8.75|
+|4/05|Finish Save/Load rework and begin Serialization. |.75|
+|4/07|Serialization work and unit tests. |3|
+|4/08|Deserialization work and unit tests. |3|
+|Total Hours||15.5|
