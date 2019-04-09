@@ -4,11 +4,11 @@
 
 | Project Feature  | Type | Assigned | Status |
 | ------------- | ------------- | ------ | ---- |
-| Title Screen  | Required  | Ana | Incomplete |
-| High Score Screen | Required | Ana | Incomplete |
+| Title Screen  | Required  | Ana | Complete |
+| High Score Screen | Required | Ana | Complete |
 | Save/Load | Required | Jason | Incomplete |
-| Player Movement | Required | Robin | Incomplete |
-| Enemy Movement | Required | Stone| Incomplete |
+| Player Movement | Required | Robin | Complete |
+| Enemy Movement | Required | Stone| Complete  |
 
 ## Beta Due(4/15)
 
