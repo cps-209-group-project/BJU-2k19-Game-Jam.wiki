@@ -6,7 +6,7 @@
 | ------------- | ------------- | ------ | ---- |
 | Title Screen  | Required  | Ana | Complete |
 | High Score Screen | Required | Ana | Complete |
-| Save/Load | Required | Jason | Incomplete |
+| Save/Load | Required | Jason | Complete |
 | Player Movement | Required | Robin | Complete |
 | Enemy Movement | Required | Stone| Complete  |
 
