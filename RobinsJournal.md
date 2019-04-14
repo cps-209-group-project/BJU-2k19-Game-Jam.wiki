@@ -7,4 +7,5 @@
 |4/5|Continued work on jump method.|1|
 |4/7|Continued debugging jump method|4:20|
 |4/8|Completed jump method|3| 
-|4/8|Total Hours:|19.20|
+|4/12|Implemented game play audio on game start, and stop audio on closing window.|1|
+|4/8|Total Hours:|20.20|
