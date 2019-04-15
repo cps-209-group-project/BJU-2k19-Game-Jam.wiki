@@ -12,3 +12,4 @@
 |4/13|Worked on collision and player/enemy interaction |5|
 |4/14|Finished collision and gameplay logic. (Lives, Timer, Game Over, Note Objective) |5|
 |4/15|Polish and game screen additions to get game ready for BETA |1|
+|4/15|Added Cheat Mode and Basic Points System |1|
