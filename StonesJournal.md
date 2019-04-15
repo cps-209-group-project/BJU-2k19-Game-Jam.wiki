@@ -1,4 +1,4 @@
-## Total Hours: 30
+## Total Hours: 31
 
 |Date|Work Accomplished|Hours|
 |----|-----------------|-----|
@@ -10,4 +10,5 @@
 |4/4|Did more work on enemy and note movement |3|
 |4/8|Polished Game screen and worked on random position generator |6|
 |4/13|Worked on collision and player/enemy interaction |5|
-|4/15|Finished collision and gameplay logic. (Lives, Timer, Game Over, Note Objective) |5|
+|4/14|Finished collision and gameplay logic. (Lives, Timer, Game Over, Note Objective) |5|
+|4/15|Polish and game screen additions to get game ready for BETA |1|
