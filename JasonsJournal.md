@@ -7,4 +7,6 @@
 |4/05|Finish Save/Load rework and begin Serialization. |.75|
 |4/07|Serialization work and unit tests. |3|
 |4/08|Deserialization work and unit tests. |3|
-|Total Hours||15.5|
+|4/12|Work on Save/Load implementation. |.75|
+|4/14|Finishing work on Save/Load implementation. (Brain took a while to get going)|5|
+|Total Hours||21.25|
