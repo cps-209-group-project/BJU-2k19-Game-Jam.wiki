@@ -17,8 +17,8 @@
 | Collision Detection  | Required  | Stone | Incomplete |
 | Basic Gameplay  | Required  | Stone | Incomplete |
 | Sound Effects | Required | Robin | Incomplete |
-| Save/Load | Required | Jason | Incomplete |
-| Difficulty Modes | Required | Jason | Incomplete |
+| Save/Load | Required | Jason | Complete |
+| Difficulty Modes | Required | Jason | Incomplete (Moved to Release Candidate)|
 | Cheat Mode | Required | Robin | Incomplete |
 | About Screen | Required | Ana| Incomplete |
 | Help Screen | Required | Ana| Incomplete |
