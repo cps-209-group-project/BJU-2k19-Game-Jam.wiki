@@ -14,14 +14,14 @@
 
 | Project Feature  | Type | Assigned | Status |
 | ------------- | ------------- | ------ | ---- |
-| Collision Detection  | Required  | Stone | Incomplete |
-| Basic Gameplay  | Required  | Stone | Incomplete |
+| Collision Detection  | Required  | Stone | Complete |
+| Basic Gameplay  | Required  | Stone | Complete |
 | Sound Effects | Required | Robin | Incomplete |
 | Save/Load | Required | Jason | Complete |
 | Difficulty Modes | Required | Jason | Incomplete (Moved to Release Candidate)|
-| Cheat Mode | Required | Robin | Incomplete |
-| About Screen | Required | Ana| Incomplete |
-| Help Screen | Required | Ana| Incomplete |
+| Cheat Mode | Required | Stone| Incomplete |
+| About Screen | Required | Robin| Incomplete |
+| Help Screen | Required | Robin| Incomplete |
 
 ## Release Candidate Due(4/22)
 
