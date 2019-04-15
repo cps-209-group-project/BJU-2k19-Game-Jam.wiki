@@ -9,3 +9,5 @@
 |4/3|Implemented the game window and added the game object mechanics |3|
 |4/4|Did more work on enemy and note movement |3|
 |4/8|Polished Game screen and worked on random position generator |6|
+|4/13|Worked on collision and player/enemy interaction |5|
+|4/15|Finished collision and gameplay logic. (Lives, Timer, Game Over, Note Objective) |5|
