@@ -9,4 +9,5 @@
 |4/08|Deserialization work and unit tests. |3|
 |4/12|Work on Save/Load implementation. |.75|
 |4/14|Finishing work on Save/Load implementation. (Brain took a while to get going)|6|
-|Total Hours||22.25|
+|4/15|Fixing bugs with Saving and Loading |3|
+|Total Hours||25.25|
