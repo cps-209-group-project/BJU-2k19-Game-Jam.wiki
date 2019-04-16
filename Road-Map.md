@@ -18,7 +18,6 @@
 | Basic Gameplay  | Required  | Stone | Complete |
 | Sound Effects | Required | Robin | Incomplete |
 | Save/Load | Required | Jason | Complete |
-| Difficulty Modes | Required | Jason | Incomplete (Moved to Release Candidate)|
 | Cheat Mode | Required | Stone| Complete |
 | About Screen | Required | Robin| Incomplete |
 | Help Screen | Required | Robin| Incomplete |
@@ -28,9 +27,10 @@
 | Project Feature  | Type | Assigned | Status |
 | ------------- | ------------- | ------ | ---- |
 | Multiple Levels  | Required  | Jason | Incomplete |
-| Animation | Required | Ana | Incomplete |
+| Animation | Required | Robin | Incomplete |
 | Multi-Planar Gameplay | Required | Stone | Incomplete |
 | Easter Eggs | Bonus | Robin | Incomplete |
+| Difficulty Modes | Required | Jason | Incomplete |
 
 # Key Responsibilities 
 
