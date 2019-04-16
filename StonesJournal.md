@@ -1,4 +1,4 @@
-## Total Hours: 32
+## Total Hours: 34
 
 |Date|Work Accomplished|Hours|
 |----|-----------------|-----|
@@ -13,3 +13,4 @@
 |4/14|Finished collision and gameplay logic. (Lives, Timer, Game Over, Note Objective) |5|
 |4/15|Polish and game screen additions to get game ready for BETA |1|
 |4/15|Added Cheat Mode and Basic Points System |1|
+|4/16|Helped with Save/Load and fixed jumping over notes. Fixed model view violations. |2|
