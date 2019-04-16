@@ -30,7 +30,7 @@
 | Animation | Required | Robin | Incomplete |
 | Multi-Planar Gameplay | Required | Stone | Incomplete |
 | Easter Eggs | Bonus | Robin | Incomplete |
-| Difficulty Modes | Required | Jason | Incomplete |
+| Difficulty Modes | Required | Jason | Incomplete (Moved from BETA) |
 
 # Key Responsibilities 
 
