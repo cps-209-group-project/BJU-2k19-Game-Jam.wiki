@@ -8,5 +8,6 @@
 |4/7|Continued debugging jump method|4:20|
 |4/8|Completed jump method|3| 
 |4/12|Implemented game play audio on game start, and stop audio on closing window.|1|
-|4/15|Worked on most of high score code.|5|
-|4/8|Total Hours:|25.20|
+|4/14|Worked on Help screen.|3|
+|4/15|Worked on most of high score code.|4|
+|4/8|Total Hours:|27.20|
