@@ -10,5 +10,6 @@
 |4/12|Implemented game play audio on game start, and stop audio on closing window.|1|
 |4/14|Worked on Help screen.|3|
 |4/15|Worked on most of high score code.|4|
-4/16|Implemented high scores with a few bugs.|5|
-|4/15|Total Hours:|32.20|
+|4/16|Implemented high scores with a few bugs.|5|
+|4/17|Worked on fixing high scores bug, worked on high score name entry handler.|2.15|
+|4/15|Total Hours:|34.35|
