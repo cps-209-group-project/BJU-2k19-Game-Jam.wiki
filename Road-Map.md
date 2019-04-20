@@ -20,7 +20,7 @@
 | Save/Load | Required | Jason | Complete |
 | Cheat Mode | Required | Stone| Complete |
 | About Screen | Required | Robin| Incomplete |
-| Help Screen | Required | Robin| Incomplete |
+| Help Screen | Required | Robin| Complete |
 
 ## Release Candidate Due(4/22)
 
