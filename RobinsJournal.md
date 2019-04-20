@@ -12,4 +12,5 @@
 |4/15|Worked on most of high score code.|4|
 |4/16|Implemented high scores with a few bugs.|5|
 |4/17|Worked on fixing high scores bug, worked on high score name entry handler.|2.15|
-|4/15|Total Hours:|34.35|
+|4/18|Implemented game over screen.|1|
+|4/15|Total Hours:|35.35|
