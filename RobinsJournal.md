@@ -13,4 +13,6 @@
 |4/16|Implemented high scores with a few bugs.|5|
 |4/17|Worked on fixing high scores bug, worked on high score name entry handler.|2.15|
 |4/18|Implemented game over screen.|1|
-|4/15|Total Hours:|35.35|
+|4/20|Started work on about screen. Worked on implementing sound effects for object collision.|5|
+|4/22|Finished about screen (beginning information was lost).|1|
+|4/15|Total Hours:|41.35|
