@@ -1,4 +1,4 @@
-## Total Hours: 34
+## Total Hours: 45
 
 |Date|Work Accomplished|Hours|
 |----|-----------------|-----|
@@ -14,3 +14,7 @@
 |4/15|Polish and game screen additions to get game ready for BETA |1|
 |4/15|Added Cheat Mode and Basic Points System |1|
 |4/16|Helped with Save/Load and fixed jumping over notes. Fixed model view violations. |2|
+|4/18|Revised code and fixed merge |4|
+|4/19|Worked on game screen additions. |2|
+|4/20|Worked out bugs with game play and enhanced movement |3|
+|4/21| Worked on Multi-Planar Gameplay and implementing jumping on objects |5|
