@@ -19,7 +19,7 @@
 | Sound Effects | Required | Robin | Incomplete |
 | Save/Load | Required | Jason | Complete |
 | Cheat Mode | Required | Stone| Complete |
-| About Screen | Required | Robin| Incomplete |
+| About Screen | Required | Robin| Complete |
 | Help Screen | Required | Robin| Complete |
 
 ## Release Candidate Due(4/22)
