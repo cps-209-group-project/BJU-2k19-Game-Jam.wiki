@@ -16,7 +16,7 @@
 | ------------- | ------------- | ------ | ---- |
 | Collision Detection  | Required  | Stone | Complete |
 | Basic Gameplay  | Required  | Stone | Complete |
-| Sound Effects | Required | Robin | Incomplete |
+| Sound Effects | Required | Robin | Complete |
 | Save/Load | Required | Jason | Complete |
 | Cheat Mode | Required | Stone| Complete |
 | About Screen | Required | Robin| Complete |
@@ -29,7 +29,7 @@
 | Multiple Levels  | Required  | Jason | Incomplete |
 | Animation | Required | Robin | Incomplete |
 | Multi-Planar Gameplay | Required | Stone | Incomplete |
-| Easter Eggs | Bonus | Robin | Incomplete |
+| Easter Eggs | Bonus | Robin | Complete |
 | Difficulty Modes | Required | Jason | Incomplete (Moved from BETA) |
 
 # Key Responsibilities 
