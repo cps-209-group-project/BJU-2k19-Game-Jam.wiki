@@ -38,5 +38,5 @@
 | ------------- | ------------- | 
 | Auxiliary Screens  | Ana |
 | Serialization  | Jason |
-| Gameplay (Enemy/Environment) | Stone |
+| Gameplay (Enemy/Environment) and Game Play Screen | Stone |
 | Gameplay (Player) and utilizing sound effects  | Robin|
