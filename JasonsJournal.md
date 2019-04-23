@@ -11,9 +11,9 @@
 |4/14|Finishing work on Save/Load implementation. (Brain took a while to get going)|6|
 |4/15|Fixing bugs with Saving and Loading |3|
 |4/16|Working on adding Difficulties |.75|
-|4/17|Continued work on difficulties |.75|
+|4/17|Continued work on difficulties |1.75|
 |4/19|More work on difficulties and beginning work on adding multiple levels |1.75|
 |4/20|Work on polishing difficulties |2|
-|4/21|Completed work on difficulties, and almost completing multiple levels (with saving and loading) |4|
+|4/21|Completed work on difficulties, and almost completing multiple levels (with saving and loading) |5|
 |4/22|Added two more levels and completed the multiple level work |1.5|
-|Total Hours||36|
+|Total Hours||38|
