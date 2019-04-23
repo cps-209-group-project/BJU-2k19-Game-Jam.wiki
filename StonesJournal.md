@@ -1,4 +1,4 @@
-## Total Hours: 48
+## Total Hours: 52
 
 |Date|Work Accomplished|Hours|
 |----|-----------------|-----|
@@ -18,3 +18,4 @@
 |4/19|Worked on game screen additions. |2|
 |4/20|Worked out bugs with game play and enhanced movement |3|
 |4/21| Worked on Multi-Planar Gameplay and implementing jumping on objects |5|
+|4/22| Worked on last minute bug fixes and game play errors for Release Candidate |4|
