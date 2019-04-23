@@ -26,11 +26,11 @@
 
 | Project Feature  | Type | Assigned | Status |
 | ------------- | ------------- | ------ | ---- |
-| Multiple Levels  | Required  | Jason | Incomplete |
+| Multiple Levels  | Required  | Jason | Complete|
 | Animation | Required | Robin | Incomplete |
-| Multi-Planar Gameplay | Required | Stone | Incomplete |
+| Multi-Planar Gameplay | Required | Stone | Complete|
 | Easter Eggs | Bonus | Robin | Complete |
-| Difficulty Modes | Required | Jason | Incomplete (Moved from BETA) |
+| Difficulty Modes | Required | Jason | Complete (Moved from BETA) |
 
 # Key Responsibilities 
 
