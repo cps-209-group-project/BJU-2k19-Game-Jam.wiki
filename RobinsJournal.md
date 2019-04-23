@@ -16,4 +16,5 @@
 |4/20|Started work on about screen. Worked on implementing sound effects for object collision.|5|
 |4/22|Finished about screen (beginning information was lost).|1|
 |4/22|Tried to implement playing two audio files at same time.|1|
-|4/15|Total Hours:|42.35|
+|4/22|Implemented easter egg.|4|
+|4/22|Total Hours:|46.35|
