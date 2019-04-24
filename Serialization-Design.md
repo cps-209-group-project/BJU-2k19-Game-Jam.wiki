@@ -6,19 +6,20 @@ The GameController is the uppermost level of the serialization and contains Poin
 
 
 Example save file contents:
-Points:52
 
-Notes:99
+Points:220
 
-Player:Lives=3,PosX=20,PosY=20,ImgPath=p2.png
+Notes:0
 
-Level:Difficulty=EASY,NoteObjective=90
+Player:Lives=2,PosX=200,PosY=50,State=running,JumpCeiling1=200,JumpCeiling2=240,ImgPath=Dr. Schaub.png
+
+Level:Difficulty=MEDIUM,Minutes=0,Seconds=24,NoteObjective=20,LevelName=andante
 
 GameObjects:
 
-Speed=3,PosX=20,PosY=20,ImgPath=o1.png
+Speed=4,PosX=4184,PosY=91,ImgPath=flat-1.png.png
 
-Speed=2,PosX=5,PosY=10,ImgPath=o2.png
+Speed=4,PosX=10575,PosY=144,ImgPath=quarterNote-1.png.png
 
 # Links:
 
