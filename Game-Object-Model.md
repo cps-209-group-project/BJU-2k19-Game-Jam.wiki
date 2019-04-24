@@ -12,8 +12,6 @@ Holds instance to Level.
 - hardImages : Holds the list of images used in the hard difficulty
 - insaneImages : Holds the list of images used in the insane difficulty
 - rand : Holds an instance of the Random class.
-
-
 - Save() : Method used to save the game which calls the Serialize method.
 - Load() : Method used to load the game which calls the Deserialize method.
 - Serialize() : Method used to turn the properties and components of GameController into a string.
@@ -24,6 +22,7 @@ Holds instance to Level.
 - ModeratoLevel() : Method that calls CreateLevel() and names the level "moderato"
 - AndanteLevel() : Method that calls CreateLevel() and names the level "andante"
 - LargoLevel() : Method that calls CreateLevel() and names the level "largo"
+- DetermineDifficulty() : Method used to change the properties of the Game based on the difficulty.
 
 ## Level
 - GameObjs : Holds a list of the game objects currently in the level.
