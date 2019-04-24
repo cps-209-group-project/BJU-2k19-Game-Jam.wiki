@@ -1,4 +1,4 @@
-![](https://imgur.com/S4kQD3a)
+![](https://imgur.com/S4kQD3a.png)
 ## GameController
 Holds instance to Level.
 - isGameOver : a bool variable that checks if the game is in progress.
