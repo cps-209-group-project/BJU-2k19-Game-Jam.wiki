@@ -8,15 +8,14 @@ https://github.com/cps-209-group-project/BJU-2k19-Game-Jam/tree/master/Symphony%
 ## Sounds:
 Sound effects found at zapsplat.com & freemusicarchive.org
 
-- Game title screen - https://www.zapsplat.com/music/symphony-orchestra-tuning-up-before-concert-with-people-in-audience/
-- Game play - https://www.zapsplat.com/music/on-the-ball-cartoon-music-with-orchestral-elements/
+- Game title screen - https://www.zapsplat.com/music/on-the-ball-cartoon-music-with-orchestral-elements/
 - Game over - https://www.zapsplat.com/music/cartoon-fail-descending-musical-tone-with-tuba-marimba-and-oboe/
 - Game won - http://freemusicarchive.org/music/Advent_Chamber_Orchestra/Selections_from_the_2005-2006_Season/Advent_Chamber_Orchestra_-_04_-_Mozart_-_A_Little_Night_Music_allegro
 - Good note collection - https://www.zapsplat.com/music/gamelan-gender-small-single-mallet-hit-high-pitched-3/
 - Accidental contact - https://www.zapsplat.com/music/cartoon-impact-ukulele-strings-slight-ascend-1/
 
 # Gameplay
-A player will start at the Title Screen. They will be shown several options where they may go. (Start Game, About, High Scores) The main option will be the start game button. This will bring up the choose difficulty window. Once the player selects a difficulty, the game window will appear, and the game begins. The player will begin with three lives. It will be a side scroll game view. The player will begin to be bombarded by oncoming musical notes. Each note that is collected will give a unique point value depending on the note collected. Each flat/sharp that the player hits will take a life from the player. If the player manages to get the number of objective notes for that level, he/she will proceed to the next level with an increased number of notes to collect. 
+A player will start at the Title Screen. They will be shown several options where they may go. (Start Game, About, High Scores, Help) The main option will be the start game button. This will bring up the choose difficulty window. Once the player selects a difficulty, the game window will appear, and the game begins. The player will begin with three lives. It will be a side scroll game view. The player will begin to be bombarded by oncoming musical notes. Each note that is collected will give a unique point value depending on the note collected. Each flat/sharp that the player hits will take a life from the player. The player may jump on an organ to reach notes. If the player manages to get the number of objective notes for that level, he/she will proceed to the next level with an increased number of notes to collect. 
 
 # Player Lives
 Players will start the game with three lives and when they come in contact with a sharp or flat they will lose a life.
@@ -48,7 +47,7 @@ Eighth Note = 10
 Quarter Note = 20
 Half Note = 30
 Whole Note = 40
-Treble Clef = amount of points the player currently has times 2 (if current points are 50, collecting a treble clef would result in 100)
+Treble Clef = amount of points the player currently has times 2 (if current points are 50, collecting a treble clef would result in 100. If current points = 0, treble clef with give 10 points.)
 
 # Level Progression
 The player will proceed once the objective number of notes are collected.
