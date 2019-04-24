@@ -16,4 +16,5 @@
 |4/20|Work on polishing difficulties |2|
 |4/21|Completed work on difficulties, and almost completing multiple levels (with saving and loading) |5|
 |4/22|Added two more levels and completed the multiple level work |1.5|
-|Total Hours||38|
+|4/23|Polishing and troubleshooting|1|
+|Total Hours||39|
