@@ -7,6 +7,10 @@ Holds instance to Level.
 - Player : holds an instance to the Player.
 - Points : Holds the points achieved during the game.
 - Notes : Holds the notes picked up during the game.
+- easyImages : Holds the list of images used in the easy difficulty
+- mediumImages : Holds the list of images used in the medium difficulty
+- hardImages : Holds the list of images used in the hard difficulty
+- insaneImages : Holds the list of images used in the insane difficulty
 - rand : Holds an instance of the Random class.
 
 ## Level
