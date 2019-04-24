@@ -2,10 +2,12 @@
 ## GameController
 Holds instance to Level.
 - isGameOver : a bool variable that checks if the game is in progress.
+- isCheatEnabled : a bool variable that checks if the cheat mode is enabled.
 - Level : the world object that controls each level.
 - Player : holds an instance to the Player.
 - Points : Holds the points achieved during the game.
 - Notes : Holds the notes picked up during the game.
+- rand : Holds an instance of the Random class.
 
 ## Level
 - GameObjs : Holds a list of the game objects currently in the level.
