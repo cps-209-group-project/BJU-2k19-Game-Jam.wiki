@@ -13,6 +13,17 @@ Holds instance to Level.
 - insaneImages : Holds the list of images used in the insane difficulty
 - rand : Holds an instance of the Random class.
 
+- Save() : Method used to save the game which calls the Serialize method.
+- Load() : Method used to load the game which calls the Deserialize method.
+- Serialize() : Method used to turn the properties and components of GameController into a string.
+- Deserialize() : Method used to convert the string of properties and components of GameController back into actual values which are reassigned to their properties.
+- CreateLevel() : Method called by the specific level creation methods to build the base of the level
+- PrestoLevel() : Method that calls CreateLevel() and names the level "presto"
+- AllegroLevel() : Method that calls CreateLevel() and names the level "allegro"
+- ModeratoLevel() : Method that calls CreateLevel() and names the level "moderato"
+- AndanteLevel() : Method that calls CreateLevel() and names the level "andante"
+- LargoLevel() : Method that calls CreateLevel() and names the level "largo"
+
 ## Level
 - GameObjs : Holds a list of the game objects currently in the level.
 - Note Objective : The number of required notes for each level.
