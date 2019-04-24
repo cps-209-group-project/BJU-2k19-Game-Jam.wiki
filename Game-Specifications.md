@@ -16,30 +16,30 @@ Sound effects found at zapsplat.com & freemusicarchive.org
 - Accidental contact - https://www.zapsplat.com/music/cartoon-impact-ukulele-strings-slight-ascend-1/
 
 # Gameplay
-A player will start at the Title Screen. They will be shown several options where they may go. (Start Game, About, High Scores) The main option will be the start game button. This will bring up the game window and begin the game. The player will begin with five lives. It will be a side scroll game view. The player will begin to be bombarded by oncoming musical notes. Each note that is collected will give a unique point value depending on the note collected. Each flat/sharp that the player hits will take a life from the player. If the player manages to get the number of objective notes for that level, he will proceed to the next level with increased difficulty. Each level poses more enemies and faster speeds. 
+A player will start at the Title Screen. They will be shown several options where they may go. (Start Game, About, High Scores) The main option will be the start game button. This will bring up the choose difficulty window. Once the player selects a difficulty, the game window will appear, and the game begins. The player will begin with three lives. It will be a side scroll game view. The player will begin to be bombarded by oncoming musical notes. Each note that is collected will give a unique point value depending on the note collected. Each flat/sharp that the player hits will take a life from the player. If the player manages to get the number of objective notes for that level, he/she will proceed to the next level with an increased number of notes to collect. 
 
 # Player Lives
-Players will start the game with five lives and when they come in contact with a sharp or flat they will lose a life.
+Players will start the game with three lives and when they come in contact with a sharp or flat they will lose a life.
+
 # Level Design
-Each level is designed to increase in difficulty. Each level will have a specific number of notes to collect to advance to the next level. The higher the level you advance to the higher the speed each object possesses. The enemy will also deal more damage to you.
+Each level will have a specific number of notes to collect to advance to the next level. The higher the level you advance to the more amount of notes you must collect. Once the player collects all of the notes on Presto (level five), they will have won the game.
 
 # Player Death
 The player will die when he loses all of his remaining hearts. The player loses a heart when he hits a sharp or flat note. 
 
 # HUD (Heads Up Display)
 The following elements will be viewable
+- Lives
+- Amount of notes to collect
 - Timer
-- Health
-- Objective notes to grab each level
 - Score
-- Level
 
 # Game Controls
-Player will be allowed to jump
+Player will be allowed to jump and double jump. A double jump is essentially one jump quickly proceeded by a second jump, allowing the player to get higher than if they did a single jump.
 
-Space Bar = Jump
+Spacebar = Jump
 
-Double Tap Space Bar = Double Jump
+Double Tap Spacebar = Double Jump
 
 # Scoring Points
 Players will receive points based on the notes they hit.
