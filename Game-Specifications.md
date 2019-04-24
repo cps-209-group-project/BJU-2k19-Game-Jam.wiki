@@ -44,10 +44,11 @@ Double Tap Spacebar = Double Jump
 # Scoring Points
 Players will receive points based on the notes they hit.
 
-Eighth Note = 100
-Quarter Note = 200
-Half Note = 300
-Whole Note = 400
+Eighth Note = 10
+Quarter Note = 20
+Half Note = 30
+Whole Note = 40
+Treble Clef = amount of points the player currently has times 2 (if current points are 50, collecting a treble clef would result in 100)
 
 # Level Progression
 The player will proceed once the objective number of notes are collected.
@@ -59,6 +60,9 @@ The player will proceed once the objective number of notes are collected.
 
 # Title Screen
 This screen will have buttons that open the help screen, high score screen, about screen, and being able to start the game. 
+
+# Choose Difficulty Screen
+This screen will have four options of difficulties in the form of four buttons. These difficulties are easy, medium, hard, or insane.
 
 # Help Screen
 A help screen will display the objective and controls. Also will give a list of what each note gives you and how to play the game.
