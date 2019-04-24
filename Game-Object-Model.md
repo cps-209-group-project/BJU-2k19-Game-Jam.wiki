@@ -13,6 +13,7 @@ Holds instance to Level.
 - insaneImages : Holds the list of images used in the insane difficulty
 - rand : Holds an instance of the Random class.
 
+
 - Save() : Method used to save the game which calls the Serialize method.
 - Load() : Method used to load the game which calls the Deserialize method.
 - Serialize() : Method used to turn the properties and components of GameController into a string.
