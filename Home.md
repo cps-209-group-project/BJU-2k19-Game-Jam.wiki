@@ -1,5 +1,5 @@
 # Project Overview
-![Test](https://imgur.com/a/XFVA03t)
+![](https://i.imgur.com/j0boXiQ.png)
 ## Game
 - [[Project Proposal]]
 
