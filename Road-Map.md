@@ -36,7 +36,6 @@
 
 | Responsibility  |Assigned | 
 | ------------- | ------------- | 
-| Auxiliary Screens  | Ana |
 | Serialization  | Jason |
 | Gameplay (Enemy/Environment) and Game Play Screen | Stone |
-| Gameplay (Player) and utilizing sound effects  | Robin|
+| Gameplay (Player) and utilizing sound effects and Finishing auxiliary screens | Robin|
