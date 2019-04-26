@@ -17,4 +17,5 @@
 |4/21|Completed work on difficulties, and almost completing multiple levels (with saving and loading) |5|
 |4/22|Added two more levels and completed the multiple level work |1.5|
 |4/23|Polishing and troubleshooting|1|
-|Total Hours||39|
+|4/24|More polishing and updating Wiki pages|1|
+|Total Hours||40|
