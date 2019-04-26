@@ -27,37 +27,32 @@ Holds instance to Level.
 ## Level
 - GameObjs : Holds a list of the game objects currently in the level.
 - Note Objective : The number of required notes for each level.
+- Difficulty : The difficulty (enum)
+- Min : Variable for the minutes of the timer (helps with serialization)
+- Seconds : Variable for the seconds of the timer (helps with serialization)
+- Serialize() : The serialize method for Level
+- Deserialize() : The deserialize method for level
 
 ## Player
 Holds key events that set the bool "isJumping" to true.
-- isJumping : a bool to hold the state of the player.
+- imgPath : The image path for the player
+- isJumping : A bool to hold whether the player is jumping or not.
+- jumpceiling1 : Holds the value that determines how high the first jump is.
+- jumpceiling2 : Holds the value that determines how high the second jump is.
+- Lives : Holds the current lives of the player.
+- PosX : Holds the player's current X position.
+- PosY : Holds the player's current Y position.
+- State : Holds the current state of the player.
+- Serialize() : The serialize method for Player.
+- Deserialize() : The deserialize method for Player.
+- KeyIsDown() : Handles the key down press and acts accordingly.
+
 
 ## GameObject
 A abstract class that every game object inherits from.
 - ImgPath : Holds the path to the object image.
-- PosX : holds the x-coord position of the object on the screen.
-- PosY : holds the y-coord position of the object on the screen.
+- PosX : Holds the x-coord position of the object on the screen.
+- PosY : Holds the y-coord position of the object on the screen.
 - Speed : holds the speed of the object.
-
-### Sharp
-Inherits the properties from GameObject.
-- Damage : the damage value given when this enemy is hit.
-
-### Flat
-Inherits the properties from GameObject.
-- Damage : the damage value given when this enemy is hit.
-### WholeNote
-Inherits from Game Object
-- Points : the point value given when this note is collected.
-
-### EighthNote
-Inherits from Game Object
-- Points : the point value given when this note is collected.
-
-### HalfNote
-Inherits from Game Object
-- Points : the point value given when this note is collected.
-
-### QuarterNote
-Inherits from Game Object
-- Points : the point value given when this note is collected.
+- Serialize() : The serialize method for GameObject.
+- Deserialize() : The deserialize method for GameObject.
